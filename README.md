@@ -1,10 +1,10 @@
 # DALL-E 3 Image Generation Block for Edge Impulse
 
-This is a transformation block that uses DALL-E 3 to generate synthetic data for your Edge Impulse project.
+This is a custom synthetic data block that uses DALL-E 3 to generate image data for your Edge Impulse project.
 
 ## How to run (Edge Impulse)
 
-### Using the Synthetic Data feature (professional & enterprise)
+### Using the Synthetic Data feature (enterprise)
 
 The Studio now has a feature for interacting with Synthetic Data directly from the Studio; and the DALL-E 3 block is available there.
 
