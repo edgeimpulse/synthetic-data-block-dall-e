@@ -4,11 +4,11 @@ This is a custom synthetic data block that uses DALL-E 3 to generate image data 
 
 ## How to run (Edge Impulse)
 
-### Using the Synthetic Data feature (enterprise)
+### Using the Synthetic Data feature
 
 The Studio now has a feature for interacting with Synthetic Data directly from the Studio; and the DALL-E 3 block is available there.
 
-1. Go to a Professional or Enterprise project, choose **Data acquisition > Synthetic data**.
+1. Go to a project, choose **Data acquisition > Synthetic data**.
 2. Select the 'DALL-E 3 Synthetic Image Generator' block, fill in your prompt and label, and hit *Generate data*.
 
     > You currently need an OpenAI API Key, see https://platform.openai.com/docs/api-reference/authentication
